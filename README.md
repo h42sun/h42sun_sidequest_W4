@@ -1,45 +1,27 @@
 ## Project Title
 
-GBDA302 Week 4 Example 4: layable Maze (JSON + Level class + Player class)
-
----
-
-## Authors
-
-Karen Cochrane and David Han
+Side Quest Week 4: Dot Maze
 
 ---
 
 ## Description
 
-Based on example 3, creates and positions the player using preloads and loadJSON files.
+This project allows users to move through a maze using keyboard inputs.
+It has a border and obstructions along the path.
+The end of the maze is marked by a highlighted bevelled square that, upon the player character moving into it, will switch to another level.
 
 ---
 
-## Learning Goals
+## Interaction Instructions
 
-Learning Goals:
-
-- Loads JSON levels (preload)
-- Builds Level objects
-- Creates/positions the Player
-- Handles input + level switching
-
-It is intentionally light on "details" because those are moved into:
-
-- Level.js (grid + drawing + tile meaning)
-- Player.js (position + movement rules)
+The game starts as soon as the site is loaded.
+Press W/A/S/D or the arrow keys to move around the map.
+The player character icon will only move in free space, and will not move when attempting to move against the wall.
 
 ---
 
-## Assets
+## References
 
-N/A
-
----
-
-## GenAI
-
-The code was written by Dr. Karen Cochrane and David Han but they used GenAI to write the comments.
+Connect your in-text citations to the reference list along with additional sources that informed your design but were not directly cited. Provide all citations using the ACM reference format.
 
 ---
